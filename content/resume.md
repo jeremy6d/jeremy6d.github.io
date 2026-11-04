@@ -17,9 +17,14 @@ Jeremy has specialized in web development for over a decade, architecting a wide
 * **Frameworks:** Rails, Android, Ember.js, Node.js, Sass, Bourbon, Bootstrap, Grape, GraphQL, React, Elasticsearch
 * **Databases:** MySQL, PostgreSQL, MongoDB, Redis, Realm
 * **Platforms:** Linux, Windows, OS X, Heroku, AWS, Android
-* **Miscellaneous:** jQuery, Git, Nginx, Apache, Docker, Capybara, Varnish, Android Studio, Eclipse, VS Code, Agile/Scrum, BDD, Requirements Gathering, Systems Analysis, User Interviewing, Technical Writing, fluent German, LLM-assisted coding (Cursor)
+* **AI-Assisted Tooling**: Cursor, Claude, Copilot
+* **Miscellaneous:** jQuery, Git, Nginx, Apache, Docker, Capybara, Varnish, Android Studio,
+Eclipse, VS Code, Agile/Scrum, BDD, Requirements Gathering, Systems Analysis, User
+Interviewing, Technical Writing, fluent German, Developer Management
 
 ## Experience 
+* **Senior Software Engineer, CitiusTech** (June 2026 - present) 
+Worked as a contractor for CoverMyMeds (McKesson) to delicately decouple a database from a dozen applications. Focused extensively on Claude and Copilot assisted coding and techniques for ensuring completeness, transparency of operations, and security.
 * **Senior Software Engineer, Andros** (April 2024 - January 2026)
 Developed features for legacy Rails application focused on health professional credentialing. Supported and upgraded the legacy application. Mentored more junior engineers on Rails standards and practices. Provided consultation and direction on feature work, closely cooperating with product. Spearheaded investigations into bugs and anomalies across the Rails app and its other services. Levelled up learning about Cursor and AI tools.
 * **Managing Software Engineer, Ad Hoc** (March 2023 - February 2024)
