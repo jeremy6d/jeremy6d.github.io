@@ -106,7 +106,7 @@ disableKinds = ["section", "taxonomy", "taxonomyTerm", "RSS", "sitemap", "robots
         text = "Space/Timer: no frills meditation timer"
         url = "https://spacetimer.socialmemorycomplex.earth/"
 
-      [[params.links.list2.link]]
+      [[params.links.list3.link]]
         text = "Github"
         url = "https://github.com/jeremy6d"
 
