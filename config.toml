@@ -96,7 +96,7 @@ disableKinds = ["section", "taxonomy", "taxonomyTerm", "RSS", "sitemap", "robots
         url = "https://basket.weilandbutton.com/"
 
       [[params.links.list3.link]]
-        text = "FUUR.app: Operations management app for First Unitarian Universalist Church of Richmond"
+        text = "FUUR.app: Church operations app"
         url = "https://fuur.app/"
 
       [[params.links.list3.link]]
