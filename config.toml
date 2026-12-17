@@ -26,7 +26,7 @@ disableKinds = ["section", "taxonomy", "taxonomyTerm", "RSS", "sitemap", "robots
   favicon = "favicon.ico"
 
   # Copyright
-  copyright = "&copy;2018 Jeremy Weiland"
+  copyright = "&copy;2026 Jeremy Weiland"
 
   # Section - Content
   [params.content]
@@ -64,11 +64,15 @@ disableKinds = ["section", "taxonomy", "taxonomyTerm", "RSS", "sitemap", "robots
         text = "Other music"
         url = "https://soundcloud.com/significator"
 
+      [[params.links.list1.link]]
+        text = "Spiritual Organizing"
+        url = "https://socialmemorycomplex.earth"
+
 
   # Links List #2
   [[params.links]]
     [params.links.list2]
-      heading = "Professional"
+      heading = "Career"
 
       [[params.links.list2.link]]
         text = "Resume"
@@ -79,23 +83,35 @@ disableKinds = ["section", "taxonomy", "taxonomyTerm", "RSS", "sitemap", "robots
         url = "https://linkedin.com/in/jeremyweiland/"
 
       [[params.links.list2.link]]
-        text = "Github"
-        url = "https://github.com/jeremy6d"
-
-      # [[params.links.list2.link]]
-
-      # [[params.links.list2.link]]
-      #   text = "Dribbble"
-      #   url = "#"
+        text = "Contact"
+        url = "/contact"
 
   # Links List #3
   [[params.links]]
     [params.links.list3]
-      heading = "Contact"
+      heading = "Software"
 
       [[params.links.list3.link]]
-        text = "Send message"
-        url = "/contact"
+        text = "Basket: Case Management System for small firms"
+        url = "https://basket.weilandbutton.com/"
+
+      [[params.links.list3.link]]
+        text = "FUUR.app: Operations management app for First Unitarian Universalist Church of Richmond"
+        url = "https://fuur.app/"
+
+      [[params.links.list3.link]]
+        text = "Orbiter: Online, managed group meditation platform"
+        url = "https://orbiter.live/"
+
+      [[params.links.list3.link]]
+        text = "Space/Timer: no frills meditation timer"
+        url = "https://spacetimer.socialmemorycomplex.earth/"
+
+      [[params.links.list2.link]]
+        text = "Github"
+        url = "https://github.com/jeremy6d"
+
+
 
 
 
