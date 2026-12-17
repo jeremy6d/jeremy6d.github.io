@@ -17,10 +17,9 @@ disableKinds = ["section", "taxonomy", "taxonomyTerm", "RSS", "sitemap", "robots
 [params]
 
   # Metadata for search engines and social sharing
-  name = "Jeremy Weiland's homepage"
-  description = "Jeremy is a software developer, writer, musician, and activist in Richmond, VA."
+  name = "Jeremy Weiland"
+  description = "Official site for Jeremy Weiland: software developer, writer, musician, and activist in Richmond, VA."
   shareImage = "images/screenshot.jpg"
-  twitterHandle = "jeremy6d"
 
   # Favicon
   favicon = "favicon.ico"
